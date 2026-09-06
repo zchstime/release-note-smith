@@ -1,0 +1,4 @@
+a1b2c3|ada|feat(cli): add JSON output
+d4e5f6|lin|fix(parser): handle empty input
+f7a8b9|sam|docs: improve quick start
+c1d2e3|ada|feat(api)!: remove deprecated v1 route
