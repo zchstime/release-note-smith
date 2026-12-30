@@ -36,6 +36,18 @@ release-notes examples/commits.txt --version 1.2.0
 
 Try the safe synthetic data under [`examples/`](examples/) or run `release-notes --help` for every option.
 
+To read a local Git repository instead of a text file:
+
+```bash
+release-notes . --repo --from-tag v1.1.0 --to-tag v1.2.0 --version 1.2.0
+```
+
+This includes commits reachable from `v1.2.0` but not from `v1.1.0` (Git's
+`v1.1.0..v1.2.0` range). Omit `--to-tag` to end at `HEAD`, or omit
+`--from-tag` to include the full history through the end tag. Both flags
+accept local tag names, not branch names or revision expressions.
+`--version` sets the heading independently of the range.
+
 ## How it works
 
 ```text
